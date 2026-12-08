@@ -2,7 +2,7 @@
 
 A clean, modern, and responsive developer portfolio website showcasing my professional experience, cloud infrastructure projects, test automation solutions, and education.
 
-Live Demo: [keya-portfolio.vercel.app](https://keya-portfolio.vercel.app)
+Live Demo: [keya-portfolio.vercel.app](https://keya-goswami-portfolio.vercel.app/)
 
 ---
 
